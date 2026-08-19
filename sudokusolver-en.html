@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Sudoku Solver</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy:      #0D1F33;
+    --blue-deep: #1E3A5F;
+    --blue-mid:  #2C5F8A;
+    --yellow:    #FFD700;
+    --bg:        #EEF2F7;
+    --surface:   #FFFFFF;
+    --muted:     #5A7A99;
+    --divider:   #D4DDE8;
+  }
+
+  html { font-size: 16px; }
+
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    line-height: 1.7;
+    padding: 0 1rem 4rem;
+  }
+
+  /* ── Header ─────────────────────────────────────────── */
+  header {
+    background: var(--blue-deep);
+    margin: 0 -1rem 2.5rem;
+    padding: 2rem 1rem 1.75rem;
+    text-align: center;
+  }
+
+  .plate {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--yellow);
+    color: var(--navy);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 4px;
+    margin-bottom: 0.75rem;
+  }
+
+  header h1 {
+    color: #FFFFFF;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  header p {
+    color: #8BAAC4;
+    font-size: 0.875rem;
+    margin-top: 0.35rem;
+  }
+
+  .lang-switch {
+    margin-top: 0.75rem;
+  }
+
+  .lang-switch a {
+    color: #8BAAC4;
+    border-color: transparent;
+    font-size: 0.8rem;
+  }
+
+  .lang-switch a:hover, .lang-switch a:focus {
+    color: #FFFFFF;
+    border-color: var(--yellow);
+  }
+
+  /* ── Card ────────────────────────────────────────────── */
+  .card {
+    background: var(--surface);
+    border-radius: 10px;
+    padding: 2rem 2rem 1.75rem;
+    max-width: 680px;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 1px 4px rgba(13,31,51,0.07), 0 4px 16px rgba(13,31,51,0.05);
+  }
+
+  /* ── Sections ────────────────────────────────────────── */
+  section + section {
+    margin-top: 1.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--divider);
+  }
+
+  section h2 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--blue-mid);
+    padding-left: 0.75rem;
+    border-left: 3px solid var(--yellow);
+    margin-bottom: 0.85rem;
+    text-wrap: balance;
+  }
+
+  p { margin-bottom: 0.75rem; }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    padding-left: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  li { margin-bottom: 0.3rem; }
+
+  a {
+    color: var(--blue-mid);
+    text-decoration: none;
+    border-bottom: 1px solid var(--divider);
+    transition: color 0.15s, border-color 0.15s;
+  }
+
+  a:hover, a:focus {
+    color: var(--navy);
+    border-color: var(--yellow);
+    outline: none;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* ── Footer ──────────────────────────────────────────── */
+  footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--muted);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 480px) {
+    .card { padding: 1.5rem 1.25rem; }
+    header h1 { font-size: 1.35rem; }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --navy:    #E2EBF5;
+      --bg:      #0A1622;
+      --surface: #111E2E;
+      --muted:   #6A90B0;
+      --divider: #1E3050;
+    }
+    header { background: #0D1F33; }
+    header p { color: #5A80A0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="plate">SanDev</div>
+  <h1>Privacy Policy</h1>
+  <p>Sudoku Solver &nbsp;·&nbsp; Last updated: August 19, 2026</p>
+  <p class="lang-switch"><a href="sudokusolver.html">Nederlandse versie</a></p>
+</header>
+
+<main>
+  <div class="card">
+
+    <section>
+      <h2>About this app</h2>
+      <p>Sudoku Solver is an Android app that lets you use your camera to take a photo of a sudoku puzzle. The app recognizes the digits in the photo and then helps you by giving a hint for the next digit, automatically solving the puzzle, or checking whether the digits filled in so far can still lead to a valid solution.</p>
+    </section>
+
+    <section>
+      <h2>What data is processed</h2>
+      <ul>
+        <li><strong>Camera photos</strong> — photos of the sudoku are processed exclusively on your own device (digit recognition via Google ML Kit, fully on-device). They are not uploaded to a server and not shared with third parties.</li>
+        <li><strong>Language preference</strong> — your chosen app language (Dutch/English) is stored locally on your device so the app remembers which language you use. This data never leaves your phone.</li>
+        <li><strong>Advertising data</strong> — the app shows ads via Google AdMob. Google may process device and advertising identifiers, IP address, and ad interaction data as part of this. On first use of the app you'll see a consent screen (where legally required, e.g. within the EEA) letting you choose whether to allow personalized ads. See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> for more information on how Google processes this data.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>What we <em>don't</em> do</h2>
+      <ul>
+        <li>We do not store photos or puzzle data on our own servers.</li>
+        <li>We do not sell or share data with third parties, other than as described above for advertising via Google AdMob.</li>
+        <li>The app does not require an account or registration.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Permissions</h2>
+      <p>The app requests camera access so it can take a photo of the sudoku. Without this permission the app cannot recognize a puzzle, but you can still enter a sudoku manually.</p>
+    </section>
+
+    <section>
+      <h2>Data retention</h2>
+      <p>Photos you take are temporarily stored locally to recognize the digits, and are not kept any longer than needed for that processing. Your language preference remains stored until you remove the app from your device.</p>
+    </section>
+
+    <section>
+      <h2>Changes</h2>
+      <p>If this privacy policy changes, the date at the top of this page will be updated. We recommend checking this page periodically.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Questions about this privacy policy? Contact us at <a href="mailto:sandev13h@gmail.com">sandev13h@gmail.com</a>.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 SanDev &nbsp;·&nbsp; Sudoku Solver</p>
+</footer>
+
+</body>
+</html>
