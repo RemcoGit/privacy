@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacybeleid — DarkShell</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy:      #0D1F33;
+    --blue-deep: #1E3A5F;
+    --blue-mid:  #2C5F8A;
+    --yellow:    #FFD700;
+    --bg:        #EEF2F7;
+    --surface:   #FFFFFF;
+    --muted:     #5A7A99;
+    --divider:   #D4DDE8;
+  }
+
+  html { font-size: 16px; }
+
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--navy);
+    line-height: 1.7;
+    padding: 0 1rem 4rem;
+  }
+
+  /* ── Header ─────────────────────────────────────────── */
+  header {
+    background: var(--blue-deep);
+    margin: 0 -1rem 2.5rem;
+    padding: 2rem 1rem 1.75rem;
+    text-align: center;
+  }
+
+  .plate {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--yellow);
+    color: var(--navy);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 0.3rem 0.75rem;
+    border-radius: 4px;
+    margin-bottom: 0.75rem;
+  }
+
+  header h1 {
+    color: #FFFFFF;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  header p {
+    color: #8BAAC4;
+    font-size: 0.875rem;
+    margin-top: 0.35rem;
+  }
+
+  .lang-switch {
+    margin-top: 0.75rem;
+  }
+
+  .lang-switch a {
+    color: #8BAAC4;
+    border-color: transparent;
+    font-size: 0.8rem;
+  }
+
+  .lang-switch a:hover, .lang-switch a:focus {
+    color: #FFFFFF;
+    border-color: var(--yellow);
+  }
+
+  /* ── Card ────────────────────────────────────────────── */
+  .card {
+    background: var(--surface);
+    border-radius: 10px;
+    padding: 2rem 2rem 1.75rem;
+    max-width: 680px;
+    margin: 0 auto 1.5rem;
+    box-shadow: 0 1px 4px rgba(13,31,51,0.07), 0 4px 16px rgba(13,31,51,0.05);
+  }
+
+  /* ── Sections ────────────────────────────────────────── */
+  section + section {
+    margin-top: 1.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--divider);
+  }
+
+  section h2 {
+    font-size: 0.95rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--blue-mid);
+    padding-left: 0.75rem;
+    border-left: 3px solid var(--yellow);
+    margin-bottom: 0.85rem;
+    text-wrap: balance;
+  }
+
+  p { margin-bottom: 0.75rem; }
+  p:last-child { margin-bottom: 0; }
+
+  ul {
+    padding-left: 1.25rem;
+    margin-bottom: 0.75rem;
+  }
+
+  li { margin-bottom: 0.3rem; }
+
+  a {
+    color: var(--blue-mid);
+    text-decoration: none;
+    border-bottom: 1px solid var(--divider);
+    transition: color 0.15s, border-color 0.15s;
+  }
+
+  a:hover, a:focus {
+    color: var(--navy);
+    border-color: var(--yellow);
+    outline: none;
+  }
+
+  a:focus-visible {
+    outline: 2px solid var(--yellow);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  /* ── Footer ──────────────────────────────────────────── */
+  footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--muted);
+    max-width: 680px;
+    margin: 0 auto;
+  }
+
+  @media (max-width: 480px) {
+    .card { padding: 1.5rem 1.25rem; }
+    header h1 { font-size: 1.35rem; }
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --navy:    #E2EBF5;
+      --bg:      #0A1622;
+      --surface: #111E2E;
+      --muted:   #6A90B0;
+      --divider: #1E3050;
+    }
+    header { background: #0D1F33; }
+    header p { color: #5A80A0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="plate">SanDev</div>
+  <h1>Privacybeleid</h1>
+  <p>DarkShell &nbsp;·&nbsp; Laatst bijgewerkt: 24 augustus 2026</p>
+  <p class="lang-switch"><a href="darkshell-en.html">English version</a></p>
+</header>
+
+<main>
+  <div class="card">
+
+    <section>
+      <h2>Over deze app</h2>
+      <p>DarkShell is een Android-app waarmee je verbinding maakt met een IPTV- of mediadienst waarop jij al een abonnement hebt, met de inloggegevens (server, gebruikersnaam, wachtwoord) die die dienst je heeft gegeven. DarkShell biedt zelf geen enkele tv-, film- of seriedienst aan — het is een generieke player, vergelijkbaar met een webbrowser die je naar een server van jouw keuze stuurt.</p>
+    </section>
+
+    <section>
+      <h2>Welke gegevens worden verwerkt</h2>
+      <ul>
+        <li><strong>Server, gebruikersnaam en wachtwoord</strong> van jouw IPTV-dienst — lokaal op je apparaat opgeslagen, om verbinding te maken met jouw dienst en je kanalen, films en series op te halen.</li>
+        <li><strong>Favorieten en recent bekeken</strong> — lokaal opgeslagen zodat je lijstje en geschiedenis er de volgende keer weer staan.</li>
+        <li><strong>Weergave- en zoekvoorkeuren</strong> — lokaal opgeslagen om te onthouden hoe je de app hebt ingesteld.</li>
+        <li><strong>Chromecast (Google Play Services)</strong> — wordt alleen gebruikt wanneer je op het cast-icoon tikt om af te spelen op een Chromecast-apparaat in je eigen netwerk. Dit maakt gebruik van de wifi van je apparaat om apparaten in de buurt te vinden; er worden geen inloggegevens of kijkgedrag naar Google gestuurd.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Wat wij <em>niet</em> doen</h2>
+      <ul>
+        <li>Wij slaan niets op op onze eigen servers — die hebben we niet.</li>
+        <li>Geen account, aanmelding, naam of e-mailadres nodig.</li>
+        <li>Geen analyse-, trackings- of advertentie-SDK's.</li>
+        <li>Geen toegang tot locatie, contacten, camera of microfoon.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Over de inhoud die je bekijkt</h2>
+      <p>DarkShell heeft geen enkele relatie met de dienst waarvan je de inloggegevens invoert en heeft geen invloed op, of zicht op, de inhoud die die dienst aanbiedt. Jij bent zelf verantwoordelijk voor het rechtmatig gebruik van de dienst waarmee je verbinding maakt.</p>
+    </section>
+
+    <section>
+      <h2>Bewaartermijn</h2>
+      <p>Alles wat DarkShell opslaat (serverdetails, favorieten, geschiedenis, voorkeuren) blijft lokaal op je apparaat staan zolang de app geïnstalleerd is. Je kunt dit verwijderen via <em>App-info → Opslag → Gegevens wissen</em>, of door de app van je apparaat te verwijderen.</p>
+    </section>
+
+    <section>
+      <h2>Wijzigingen</h2>
+      <p>Als dit privacybeleid wijzigt, wordt de datum bovenaan deze pagina bijgewerkt. Wij raden aan deze pagina periodiek te raadplegen.</p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <p>Heb je vragen over dit privacybeleid? Neem dan contact op via <a href="mailto:sandev13h@gmail.com">sandev13h@gmail.com</a>.</p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <p>&copy; 2026 SanDev &nbsp;·&nbsp; DarkShell</p>
+</footer>
+
+</body>
+</html>
